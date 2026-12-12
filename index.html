@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>btc-lab · 数据库浏览器</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>btc-lab <span>数据库浏览器</span></h1>
+  <div class="meta" id="meta">载入中…</div>
+</header>
+
+<main>
+  <aside id="sidebar">
+    <input id="search" type="search" placeholder="搜索品种 / 代码…" autocomplete="off">
+    <div id="list"></div>
+  </aside>
+
+  <section id="panel">
+    <div class="toolbar">
+      <div id="title">选择一个品种</div>
+      <div class="right">
+        <div class="tf" id="tf">
+          <button data-tf="15m" class="on">15m</button>
+          <button data-tf="1h">1h</button>
+          <button data-tf="4h">4h</button>
+          <button data-tf="1d">1d</button>
+        </div>
+        <button id="reset" title="回到最新">最新</button>
+      </div>
+    </div>
+    <div class="chartwrap">
+      <canvas id="chart"></canvas>
+      <div id="tip"></div>
+    </div>
+    <div class="foot" id="foot"></div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
